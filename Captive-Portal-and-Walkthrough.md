@@ -1,6 +1,18 @@
-# Captive Portal & UI Walkthrough
+# Captive Portal & UI Walkthrough (Images & Video Clips)
 
-Visual clips captured from a live local RIS v1.0.0 instance (`http://127.0.0.1:8000`).
+Visual screenshots and video clips captured from a live local RIS v1.0.0 instance (`http://127.0.0.1:8000`).
+
+---
+
+## Video Clips
+
+| Clip | Workflow Covered | Video File |
+|---|---|---|
+| Clip 1 | Public Homepage & Platform Overview | [Watch / Download clip-01-overview.mp4](assets/clip-01-overview.mp4) |
+| Clip 2 | ISP Workspace Registration & Dual-Channel OTP | [Watch / Download clip-02-registration.mp4](assets/clip-02-registration.mp4) |
+| Clip 3 | ISP Business Overview Dashboard | [Watch / Download clip-03-workspace.mp4](assets/clip-03-workspace.mp4) |
+| Clip 4 | Internet Packages & Captive Portal Designer | [Watch / Download clip-04-captive-portal.mp4](assets/clip-04-captive-portal.mp4) |
+| Clip 5 | Public Customer Captive Portal (`/portal/demo-fiber`) | [Watch / Download clip-05-public-portal.mp4](assets/clip-05-public-portal.mp4) |
 
 ---
 
